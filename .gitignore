@@ -1,0 +1,33 @@
+# Xcode
+.DS_Store
+build/
+*.xcuserstate
+*.xcuserdatad
+xcuserdata/
+*.xcworkspace
+!default.xcworkspace
+
+# XcodeGen
+project.yml
+
+# Swift Package Manager
+.swiftpm/
+Packages
+
+# CocoaPods
+Pods/
+
+# App Icons
+Kindred Paws/Assets.xcassets/AppIcon.appiconset/
+
+# CodeBuddy
+.codebuddy/
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
